@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<html>
+    <title>Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="ll.png" alt="Restaurant Logo">
+                <span>Restaurant</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="admin.html" class="active">Admin</a></li>
+                <li><a href="user.jsp">User</a></li>
+            </ul>
+         <form action="logindb" method="post">
+
+  <div class="container">
+    <label for="uname"><b>User name</b></label>
+    <input type="text" placeholder="Enter User name" name="uname" required>
+
+    <label for="psw"><b>Password</b></label>
+    <input type="password" placeholder="Enter Password" name="psw" required>
+        
+    <button type="submit">LOGIN</button>
+  </div>
+         </form>
+    </body>
+</html>
