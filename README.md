@@ -97,7 +97,7 @@ python app.py
 BE Computer Science and Engineering Student
 
 ## 📧 Contact
-Email: your-email@gmail.com
+Email: rohithchinn8@gmail.com
 
 ---
 ⭐ If you like this project, give it a star!
