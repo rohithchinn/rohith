@@ -1,95 +1,103 @@
-# Object Counting Using Image Processing
+# 🍔 Online Food Ordering System
 
 ## 📌 Project Overview
-Object Counting Using Image Processing is a Python-based project that detects and counts objects in an image using computer vision techniques.
+The Online Food Ordering System is a web-based application that allows customers to browse food items, select their favourite dishes, add items to a cart, and place food orders online.
 
-The system processes uploaded images and identifies the number of objects present in them.
+The system provides a simple and user-friendly platform for online food ordering.
 
 ## 🎯 Objectives
-- Detect objects in images.
-- Count multiple objects automatically.
-- Reduce manual counting efforts.
-- Display accurate counting results.
+- Make food ordering easy and convenient.
+- Display available food items and prices.
+- Allow customers to place orders online.
+- Manage customer orders efficiently.
+- Reduce manual food ordering processes.
 
 ## 🛠️ Technologies Used
 - Python
-- OpenCV
-- NumPy
 - Flask
 - HTML
 - CSS
 - JavaScript
+- SQLite Database
 
 ## ⚙️ Features
-- Image Upload
-- Image Processing
-- Object Detection
-- Automatic Object Counting
-- Display Counting Results
-- User-Friendly Interface
+- User Registration and Login
+- Food Menu Display
+- Food Categories
+- Add to Cart
+- Place Food Orders
+- Order Management
+- Order History
+- Admin Dashboard
 
 ## 📂 Project Structure
+
 ```text
-Object-Counting/
+Online-Food-Ordering-System/
 │
 ├── app.py
-├── detection.py
 ├── database.py
 ├── requirements.txt
 │
 ├── templates/
 │   ├── base.html
-│   ├── dashboard.html
+│   ├── index.html
 │   ├── login.html
-│   ├── image_upload.html
-│   ├── history.html
-│   └── result.html
+│   ├── register.html
+│   ├── menu.html
+│   ├── cart.html
+│   └── orders.html
 │
-└── static/
-    ├── css/
-    ├── js/
-    └── images/
+├── static/
+│   ├── css/
+│   ├── js/
+│   └── images/
+│
+└── README.md
 ```
 
 ## 🚀 Installation and Setup
 
-1. Clone the repository:
+### 1. Clone the Repository
 
 ```bash
 git clone YOUR_REPOSITORY_URL
 ```
 
-2. Open the project folder:
+### 2. Open Project Folder
 
 ```bash
-cd Object-Counting
+cd Online-Food-Ordering-System
 ```
 
-3. Install the required packages:
+### 3. Install Requirements
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Run the application:
+### 4. Run the Application
 
 ```bash
 python app.py
 ```
 
-5. Open the application in your browser using the local URL displayed by Flask.
+### 5. Open in Browser
+
+Open the local Flask URL displayed in your terminal.
 
 ## 💻 Requirements
 - Python 3.x
-- OpenCV
-- NumPy
 - Flask
+- SQLite
+- Web Browser
 
 ## 🔮 Future Enhancements
-- Real-time object counting.
-- Video-based object counting.
-- Improved object detection accuracy.
-- Advanced image processing techniques.
+- Online Payment Integration
+- Live Order Tracking
+- Food Delivery Status
+- Customer Reviews and Ratings
+- Mobile Application Support
 
 ## 👨‍💻 Developed By
 **Rohith Kumar**
@@ -100,4 +108,5 @@ BE Computer Science and Engineering Student
 Email: rohithchinn8@gmail.com
 
 ---
+
 ⭐ If you like this project, give it a star!
