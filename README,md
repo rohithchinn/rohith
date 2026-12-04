@@ -18,7 +18,7 @@ The system provides a simple and user-friendly platform for online food ordering
 - HTML
 - CSS
 - JavaScript
-- SQLite Database
+- SQL Database
 
 ## ⚙️ Features
 - User Registration and Login
@@ -89,7 +89,7 @@ Open the local Flask URL displayed in your terminal.
 ## 💻 Requirements
 - Python 3.x
 - Flask
-- SQLite
+- SQL
 - Web Browser
 
 ## 🔮 Future Enhancements
